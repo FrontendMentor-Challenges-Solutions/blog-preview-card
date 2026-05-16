@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Blog preview card</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      @font-face {
+        font-family: "Figtree";
+        src: url("./assets/fonts/Figtree-Italic-VariableFont_wght.ttf")
+          format("truetype");
+      }
+
+      :root {
+        --clr-primary: hsl(47, 88%, 63%);
+        --clr-secondary: hsl(0, 0%, 100%);
+
+        --clr-gray-500: hsl(0, 0%, 42%);
+        --clr-gray-950: hsl(0, 0%, 7%);
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Figtree", sans-serif;
+        background-color: var(--clr-primary);
+        color: var(--clr-gray-950);
+      }
+
+      .container {
+        max-width: 1440px;
+        padding: 0 1.5rem;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 90vh;
+      }
+      .wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+        max-width: 350px;
+        padding: 20px;
+        border-radius: 20px;
+        border: 1px solid var(--clr-gray-950);
+        margin: 3rem auto;
+        background-color: var(--clr-secondary);
+        box-shadow: 5px 5px 0 0 hsl(0, 0%, 7%);
+      }
+
+      img.ill {
+        width: 100%;
+        border-radius: 13px;
+      }
+
+      .labels {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        font-size: 1rem;
+        color: var(--clr-gray-500);
+        margin-bottom: 0.75rem;
+      }
+
+      .labels .cat {
+        font-weight: 700;
+        display: inline-block;
+        padding: 0.25rem 0.75rem;
+        background-color: var(--clr-primary);
+        width: fit-content;
+        color: var(--clr-gray-950);
+      }
+
+      .content h1 {
+        font-size: 1.5rem;
+        margin-bottom: 0.75rem;
+        cursor: pointer;
+        transition: color 0.3s ease;
+      }
+
+      .content h1:hover {
+        color: var(--clr-primary);
+      }
+
+      .content p {
+        font-size: 1rem;
+        color: var(--clr-gray-500);
+        margin-bottom: 1.5rem;
+      }
+
+      .profile {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+      }
+
+      .profile img {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+      }
+
+      .profile .author {
+        font-size: 0.875rem;
+        color: var(--clr-gray-950);
+      }
+      .attribution {
+        font-size: 0.6875rem;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <article class="wrapper">
+        <img
+          class="ill"
+          src="./assets/images/illustration-article.svg"
+          alt="illustration-article"
+        />
+
+        <section class="content-container">
+          <div class="labels">
+            <span class="cat">Learning</span>
+            <span class="data">Published 21 Dec 2023</span>
+          </div>
+          <div class="content">
+            <h1>HTML & CSS foundations</h1>
+            <p
+              >These languages are the backbone of every website, defining
+              structure, content, and presentation.</p
+            >
+            <div class="profile">
+              <img src="./assets/images/image-avatar.webp" alt="avatar" />
+              <span class="author">Greg Hooper</span>
+            </div>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by
+      <a href="https://www.frontendmentor.io/profile/Abdulelah-Abacar"
+        >Abdulelah Abacar</a
+      >.
+    </footer>
+  </body>
+</html>
